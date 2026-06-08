@@ -1,0 +1,6 @@
+outs:
+- md5: 53635f5fc044df0fa935a2963894b049.dir
+  size: 1946603861
+  nfiles: 1406
+  hash: md5
+  path: plate
